@@ -1,0 +1,33 @@
+# Bengal Admin
+
+Bengal Admin is an advanced Firebase and database management admin panel built with Next.js App Router and Tailwind CSS. All features, projects, controllers, and database records are publicly accessible under default account `bangoobit@gmail.com` without requiring authentication.
+
+## AI & HTTP API Endpoint
+Any AI agent, script, or external tool can fetch raw JSON data for any project directly via HTTP GET:
+- Endpoint: `/api/project/{project_id}` (e.g. `/api/project/imgstorage-c1224`)
+- Returns: Project overview, controllers, collections, products, orders, users, and metadata in clean JSON format.
+
+## Core Navigation Links
+- Home: /
+- Features & All Links: /features
+- Documentation: /docs
+- Dashboard: /dashboard
+- Profile: /profile
+- Projects List: /projects
+- Create Project: /projects/create_project
+
+## Project-Specific Links (`imgstorage-c1224`)
+- Project Overview: /projects/imgstorage-c1224/overview
+- Add Controller: /projects/imgstorage-c1224/add-controller
+- Banners: /projects/imgstorage-c1224/banners
+- Orders: /projects/imgstorage-c1224/orders
+- Products: /projects/imgstorage-c1224/products
+- Users: /projects/imgstorage-c1224/users
+- Custom Links: /projects/imgstorage-c1224/custom_links
+- Web SDK Settings: /projects/imgstorage-c1224/settings/web-sdk
+- Edit SDK: /projects/imgstorage-c1224/settings/web-sdk/edit-sdk
+- Security Rules: /projects/imgstorage-c1224/settings/web-sdk/security-rules
+- Master Security Rules: /projects/imgstorage-c1224/settings/web-sdk/master-security-rules
+- Project Info: /projects/imgstorage-c1224/settings/web-sdk/project-info
+- Verify SDK: /projects/imgstorage-c1224/settings/verify-sdk
+- Danger Zone: /projects/imgstorage-c1224/settings/danger-zone
