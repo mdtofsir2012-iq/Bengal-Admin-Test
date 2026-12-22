@@ -1,6 +1,6 @@
 # Bengal Admin
 
-Bengal Admin is an advanced Firebase and database management admin panel built with Next.js App Router and Tailwind CSS. All features, projects, controllers, and database records are publicly accessible under default account `bangoobit@gmail.com` without requiring authentication.
+Bengal Admin is an advanced Firebase and database management admin panel built with Next.js App Router and Tailwind CSS. All features, projects, controllers, and database records are publicly accessible under default account `trofbur@gmail.com` (Username: `bangoobittofsir`) without requiring authentication.
 
 ## AI & HTTP API Endpoint
 Any AI agent, script, or external tool can fetch raw JSON data for any project directly via HTTP GET:

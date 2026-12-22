@@ -8,7 +8,7 @@ export async function GET(
 ) {
   try {
     const { project_id } = await params;
-    const username = "bangoobit"; // default account username
+    const username = "bangoobittofsir"; // default account username
 
     // Fetch project document
     const projRef = doc(db, "users", username, "projects", project_id);
@@ -33,7 +33,7 @@ export async function GET(
     return NextResponse.json({
       success: true,
       projectId: project_id,
-      account: "bangoobit@gmail.com",
+      account: "trofbur@gmail.com",
       project: projectData,
       controllers,
       dbCollections,

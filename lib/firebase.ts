@@ -24,9 +24,9 @@ const app = !getApps().length ? initializeApp(firebaseConfig) : getApp();
 
 const originalAuth = getAuth(app);
 const defaultUser = {
-  uid: "bangoobit_uid",
-  email: "bangoobit@gmail.com",
-  displayName: "Bangoobit",
+  uid: "oFHvOIclRCXYrrXY6cqtQwDxU103",
+  email: "trofbur@gmail.com",
+  displayName: "Trobfur (Tofsir)",
   photoURL: "",
   emailVerified: true,
   metadata: {
@@ -57,15 +57,15 @@ if (typeof window !== "undefined") {
     try {
       const usersSnap = await getDocs(collection(db, "users"));
       if (usersSnap.empty) {
-        const userRef = doc(db, "users", "bangoobit");
+        const userRef = doc(db, "users", "bangoobittofsir");
         await setDoc(userRef, {
-          uid: "bangoobit_uid",
-          email: "bangoobit@gmail.com",
-          username: "bangoobit",
-          name: "Bangoobit Admin",
+          uid: "oFHvOIclRCXYrrXY6cqtQwDxU103",
+          email: "trofbur@gmail.com",
+          username: "bangoobittofsir",
+          name: "Trobfur (Tofsir)",
           createdAt: new Date().toISOString()
         }, { merge: true });
-        defaultUser.uid = "bangoobit_uid";
+        defaultUser.uid = "oFHvOIclRCXYrrXY6cqtQwDxU103";
       } else {
         const firstUserDoc = usersSnap.docs[0];
         const data = firstUserDoc.data();
